@@ -13,7 +13,7 @@ export function Logo({
   onAccent?: boolean;
 }) {
   const sub = locale === "ar" ? "للحفلات" : "Events";
-  const markClass = onAccent ? "mark-on-accent" : "mark-invert-dark";
+  const markClass = onAccent ? "mark-on-accent" : "";
 
   return (
     <Link

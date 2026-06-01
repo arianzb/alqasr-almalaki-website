@@ -8,6 +8,8 @@
 */
 
 :root {
+  color-scheme: light;
+
   --bg: #fbfaf6;
   --surface: #f1eee4;
   --ink: #12161d;
@@ -25,19 +27,6 @@
 [lang="ar"] {
   --font-display: var(--font-amiri), "Times New Roman", serif;
   --font-body: var(--font-plex-ar), system-ui, sans-serif;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0a0c12;
-    --surface: #141925;
-    --ink: #f2f0e8;
-    --muted: #a3a9b8;
-    --line: rgba(242, 240, 232, 0.14);
-    --accent: #6a86ff;
-    --accent-ink: #0a0c12;
-    --accent-soft: rgba(106, 134, 255, 0.12);
-  }
 }
 
 @theme inline {
@@ -128,12 +117,7 @@
   filter: grayscale(35%) contrast(1.02);
 }
 
-/* Cobalt mark renders white on the dark CTA band. */
+/* Cobalt mark renders white on the cobalt CTA band. */
 .mark-on-accent {
   filter: brightness(0) invert(1);
-}
-@media (prefers-color-scheme: dark) {
-  .mark-invert-dark {
-    filter: brightness(0) invert(1);
-  }
 }
